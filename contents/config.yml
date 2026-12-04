@@ -1,5 +1,5 @@
 title: Zhenhua Jia's Homepage
-page-top-title: Zhenhua Jia (贾振华)
+page-top-title: Zhenhua Jia
 top-section-bg-text: Welcome to
 backgrounds:
   - static/assets/background/background.jpg
@@ -14,13 +14,13 @@ github-link:
 sections:
   - id: home
     nav: HOME
-    title: Zhenhua Jia
+    title: Zhenhua Jia (贾振华)
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
     nav: PUBLICATIONS
     title: PUBLICATIONS
     icon: bi-file-text-fill
-  - #id: awards
-    #nav: AWARDS
-    #title: AWARDS
-    #icon: bi-award-fill
+  - id: projects
+    nav: PROJECTS
+    title: PROJECTS
+    icon: bi-award-fill
