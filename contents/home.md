@@ -2,10 +2,11 @@
 
 [![Zhenhua-Jia](https://img.shields.io/badge/zhenhua_j-github-blue?logo=github)](https://github.com/Zhenhua_J)
 
-#### Work Experience
 - Assistant Professor
 
-- Changsha University of Science and Technology, Changsha, Hunan, China, 2025-
+- Master's Supervisor
+
+- Changsha University of Science and Technology, Changsha, Hunan, China, 2025-present
 
 
 #### Contact
@@ -26,4 +27,4 @@ Liaocheng University, 2014–2018
 
 
 #### Research Interests
-Domain theory (序域理论); Non-Hausdorff topology; FCA and its applications.
+Domain theory (序域理论); Non-Hausdorff topology; Quasi-metric space; Function space; FCA and its applications.
