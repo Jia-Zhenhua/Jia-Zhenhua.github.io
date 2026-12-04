@@ -5,7 +5,7 @@
 #### Work Experience
 - Assistant Professor
 
-- Changsha University of Science and Technology, 2025-
+- Changsha University of Science and Technology, Changsha, Hunan, China, 2025-
 
 
 #### Contact

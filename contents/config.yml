@@ -1,8 +1,10 @@
 title: Zhenhua Jia's Homepage
-page-top-title: Zhenhua Jia
-top-section-bg-text: Zhenhua Jia's Homepage
+page-top-title: Zhenhua Jia (贾振华)
+top-section-bg-text: Welcome to
 backgrounds:
   - static/assets/background/background.jpg
+  - static/assets/background/background1.jpg
+  - static/assets/background/background2.jpg
 background-interval-ms: 7000
 background-overlay: 0.1
 copyright-text: '&copy; Zhenhua Jia 2021-2026. All Rights Reserved.'
