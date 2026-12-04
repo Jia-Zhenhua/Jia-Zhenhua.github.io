@@ -3,6 +3,10 @@
 [![Zhenhua-Jia](https://img.shields.io/badge/zhenhua_j-github-blue?logo=github)](https://github.com/Zhenhua_J)
 
 
+-Assistant Professor
+
+-Changsha University of Science and Technology
+
 
 #### Contact
 
@@ -22,4 +26,4 @@ Liaocheng University, 2014–2018
 
 
 #### Research Interests
-Domain theory (序域理论); Non-Hausdorff topology; Quasi-metric space; FCA and its applications.
+Domain theory (序域理论); Non-Hausdorff topology; FCA and its applications.
