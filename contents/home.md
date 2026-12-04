@@ -1,6 +1,6 @@
 
 
-[![Zhenhua-Jia](https://img.shields.io/badge/zhenhua_j-github-blue?logo=github)](https://github.com/Zhenhua_J)
+[![Jia-Zhenhua](https://img.shields.io/badge/jia-zhenhua-github-blue?logo=github)](https://github.com/Jia-Zhenhua)
 
 - Assistant Professor
 
