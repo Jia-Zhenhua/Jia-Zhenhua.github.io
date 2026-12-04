@@ -1,7 +1,7 @@
 #### Published
 - Fan Feng, **Zhenhua Jia***, Qingguo Li. Quantitative continuous Δ-spaces, **Quaestiones Mathematicae**, 49(7) (2026) 1033–1049. [[Paper]](https://doi.org/10.2989/16073606.2026.2631159) 
 
-- **Zhenhua Ji**, Qingguo Li*. On function spaces related to quasi-metric spaces I, **Topology and its Applications**, 373 (2025) 109498. [[Paper]](https://doi.org/10.1016/j.topol.2025.109498) 
+- **Zhenhua Jia**, Qingguo Li*. On function spaces related to quasi-metric spaces I, **Topology and its Applications**, 373 (2025) 109498. [[Paper]](https://doi.org/10.1016/j.topol.2025.109498) 
 - **Zhenhua Jia**, Qingguo Li*. Notes on Smyth-completes and local Yoneda-completes, **Theoretical Computer Science**, 1036 (2025) 115148.[[Paper]](https://doi.org/10.1016/j.tcs.2025.115148)
 
 - **Zhenhua Jia**, Mingjie Cai*, Qingguo Li. DS-partial metric spaces and domain theory, **Topology and its Applications**, 344 (2024) 108829. [[Paper]](https://doi.org/10.1016/j.topol.2024.108829) 
