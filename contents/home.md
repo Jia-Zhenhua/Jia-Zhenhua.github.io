@@ -2,10 +2,10 @@
 
 [![Zhenhua-Jia](https://img.shields.io/badge/zhenhua_j-github-blue?logo=github)](https://github.com/Zhenhua_J)
 
+#### Work Experience
+- Assistant Professor
 
--Assistant Professor
-
--Changsha University of Science and Technology
+- Changsha University of Science and Technology, 2025-
 
 
 #### Contact
@@ -15,13 +15,13 @@ Email: Zhenhua(dot)Jia(at)csust(dot)edu(dot)cn
 
 #### Education
 
-Ph.D. in Mathematics,
+- Ph.D. in Mathematics,
 Hunan University, 2021—2025
 
-M.E. in Mathematics,
+- M.E. in Mathematics,
 Hunan Normal University, 2018—2021
 
-B.E. in Mathematics and Applied Mathematics,
+- B.E. in Mathematics and Applied Mathematics,
 Liaocheng University, 2014–2018
 
 
