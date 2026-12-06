@@ -11,7 +11,7 @@ backgrounds:
   - static/assets/background/background8.jpg
   - static/assets/background/background8.jpg
   
-background-interval-ms: 3000
+background-interval-ms: 5000
 background-overlay: 0.3
 copyright-text: '&copy; Zhenhua Jia in CSUST 2021-2026. All Rights Reserved.'
 github-link:
