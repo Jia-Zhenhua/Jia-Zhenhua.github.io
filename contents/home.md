@@ -1,7 +1,7 @@
 
 
 
-[![Jia-Zhenhua](https://img.shields.io/badge/github-blue?logo=github)](https://github.com/Jia-Zhenhua)
+[![Jia-Zhenhua](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/Jia-Zhenhua)
 
 - Assistant Professor
 
