@@ -10,8 +10,8 @@ background-interval-ms: 8000
 background-overlay: 0.2
 copyright-text: '&copy; Zhenhua Jia in CSUST 2021-2026. All Rights Reserved.'
 github-link:
-  text: Github
-  href: https://github.com/jia-zhenhua
+  text: ReserachGate
+  href: https://www.researchgate.net/profile/Zhenhua-Jia-4
 sections:
   - id: home
     nav: HOME
