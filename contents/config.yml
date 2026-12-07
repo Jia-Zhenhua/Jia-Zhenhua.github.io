@@ -1,12 +1,11 @@
 title: Zhenhua Jia's Homepage
-page-top-title: Zhenhua Jia
-top-section-bg-text: Welcome to …
+page-top-title: Zhenhua Jia's Homepage
+top-section-bg-text:  
 backgrounds:
-  - static/assets/background/background9.png
   - static/assets/background/background.jpg
   - static/assets/background/background10.jpg
-  - static/assets/background/background5.jpg
-  - static/assets/background/background8.jpg
+  - static/assets/background/background12.jpg
+  - static/assets/background/Taishan.png
   
 background-interval-ms: 9000
 background-overlay: 0.3
