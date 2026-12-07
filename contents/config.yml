@@ -5,10 +5,9 @@ backgrounds:
   - static/assets/background/background.jpg
   - static/assets/background/background10.jpg
   - static/assets/background/background12.jpg
-  - static/assets/background/Taishan.png
   
-background-interval-ms: 9000
-background-overlay: 0.3
+background-interval-ms: 8000
+background-overlay: 0.2
 copyright-text: '&copy; Zhenhua Jia in CSUST 2021-2026. All Rights Reserved.'
 github-link:
   text: Github
